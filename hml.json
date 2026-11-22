@@ -1,0 +1,19 @@
+{
+  "$schema": "https://hml-share.project96.workers.dev/v1/catalog/schema.json",
+  "schema": 1,
+  "mods": [
+    {
+      "id": "more-players",
+      "name": "ScheduleOneMorePlayers",
+      "description": "Raises Schedule I's co-op lobby cap from 4 to 8 players (configurable up to 250). Everyone in the lobby needs it.",
+      "games": [
+        "schedule-i"
+      ],
+      "icon": "thunderstore/icon.png",
+      "readme": "thunderstore/README.md",
+      "dependencies": [
+        "LavaGang-MelonLoader-0.7.3"
+      ]
+    }
+  ]
+}
